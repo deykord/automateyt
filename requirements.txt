@@ -1,0 +1,20 @@
+# Core dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# AI/API
+anthropic>=0.25.0
+python-dotenv>=1.0.0
+
+# Google APIs (for thumbnails, sheets)
+gspread>=5.10.0
+google-auth>=2.20.0
+google-auth-oauthlib>=1.0.0
+
+# YouTube scraping
+yt-dlp>=2023.10.0
+youtube-transcript-api>=0.6.0
+
+# Optional: GPU support (uncomment if needed)
+# torch>=2.0.0+cu118
+# torchaudio>=2.0.0+cu118

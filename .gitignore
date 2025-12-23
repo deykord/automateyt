@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
+.tmp/
+tmp/
+temp/
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Audio files
+*.wav
+*.mp3
+*.m4a
+
+# Image files (keep small ones, ignore large renders)
+*.psd
+*.ai
+
+# LUT files (can be large)
+*.cube
+*.3dl
+
+# Node.js
+node_modules/
+package-lock.json
+execution/video_effects/node_modules/
+execution/video_effects/out/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Google credentials
+credentials.json
+token.json
+service_account.json
+
+# Logs
+*.log
+
+# PyTorch cache
+.cache/
+torch_cache/
